@@ -4,142 +4,133 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Contact | J&C Early Childhood Consulting LLC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet" />
 </head>
 <body>
-
   <nav>
     <div class="nav-inner">
-      <div class="logo">🌱 J&C Early Childhood Consulting</div>
+      <a href="index.html" class="nav-logo">J&amp;C Early Childhood Consulting</a>
       <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
         <li><a href="services.html">Services</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="faq.html">FAQ</a></li>
         <li><a href="contact.html" class="active">Contact</a></li>
       </ul>
-      <a href="tel:9092041477" class="nav-cta">📞 (909) 204-1477</a>
+      <a href="tel:9092041477" class="nav-phone">(909) 204-1477</a>
     </div>
   </nav>
 
-  <section class="page-hero">
+  <header class="page-hero">
     <div class="container">
-      <h1>Let's Talk About Your Program</h1>
-      <p>Whether you have a specific challenge, want to explore a partnership, or just need a second opinion — we're here to help.</p>
+      <span class="kicker">Let's Talk</span>
+      <h1>Start the Conversation</h1>
+      <p>Every engagement starts with a free consultation. Tell us about your program — where you are, where you want to be, and what's getting in the way. We'll take it from there.</p>
     </div>
-  </section>
+  </header>
 
-  <section class="contact-section">
-    <div class="container">
-      <div class="contact-grid">
+  <section>
+    <div class="container contact-grid">
 
-        <div class="contact-info">
-          <h2>Get in Touch</h2>
-          <p>Reach out for a free initial consultation. We'll discuss your program's current situation, goals, and how J&C can help you move forward.</p>
-
-          <div class="contact-item">
-            <div class="contact-item-icon">📞</div>
-            <div>
-              <strong>Phone</strong><br>
-              <a href="tel:9092041477" style="color: var(--green);">(909) 204-1477</a>
-            </div>
+      <div class="contact-card">
+        <span class="kicker">Reach Out</span>
+        <h2>Contact Information</h2>
+        <div class="contact-meta">
+          <div>
+            <label>Phone</label>
+            <p><a href="tel:9092041477">(909) 204-1477</a></p>
           </div>
-
-          <div class="contact-item">
-            <div class="contact-item-icon">✉️</div>
-            <div>
-              <strong>Email</strong><br>
-              <a href="mailto:contact@jcearlychildhood.com" style="color: var(--green);">contact@jcearlychildhood.com</a>
-            </div>
+          <div>
+            <label>Email</label>
+            <p><a href="mailto:contact@jcearlychildhood.com">contact@jcearlychildhood.com</a></p>
           </div>
-
-          <div class="contact-item">
-            <div class="contact-item-icon">📍</div>
-            <div>
-              <strong>Service Area</strong><br>
-              Serving childcare centers, preschools, school districts, and churches nationwide
-            </div>
+          <div>
+            <label>Service Area</label>
+            <p>Nationwide — both virtual and on-site engagements available</p>
           </div>
-
-          <div class="contact-item">
-            <div class="contact-item-icon">💻</div>
-            <div>
-              <strong>Virtual Consulting Available</strong><br>
-              Many services available remotely — accessible anywhere
-            </div>
-          </div>
-
-          <div style="margin-top: 32px; padding: 24px; background: #F0F7F4; border-radius: 12px; border-left: 4px solid var(--green);">
-            <p style="font-weight: 700; margin-bottom: 8px; color: var(--green);">Free Initial Consultation</p>
-            <p style="color: var(--muted); font-size: 0.9rem;">Every engagement starts with a free consultation. We'll listen, ask the right questions, and help you figure out the best path forward — no pressure, no commitment.</p>
+          <div>
+            <label>Virtual Consulting</label>
+            <p>Most services can be delivered remotely. We adapt to your schedule and preferred format.</p>
           </div>
         </div>
+        <div class="callout">
+          <strong style="color: var(--forest); display:block; margin-bottom:8px;">Free Initial Consultation</strong>
+          <p>The first conversation costs nothing. We'll discuss your program's situation, your goals, and whether J&amp;C is the right fit — no sales pressure, no commitment required.</p>
+        </div>
+        <div class="callout" style="margin-top: 16px;">
+          <strong style="color: var(--forest); display:block; margin-bottom:8px;">Response Time</strong>
+          <p>We aim to respond within one business day. For urgent inquiries, calling is the fastest path.</p>
+        </div>
+      </div>
 
-        <div class="contact-form">
-          <h3>Send Us a Message</h3>
-          <form action="mailto:contact@jcearlychildhood.com" method="post" enctype="text/plain">
+      <div class="form-card">
+        <span class="kicker">Send a Message</span>
+        <h3>Tell us about your program</h3>
+        <form action="mailto:contact@jcearlychildhood.com" method="post" enctype="text/plain" style="margin-top: 22px;">
+          <div class="form-grid">
             <div class="form-group">
-              <label>Your Name</label>
-              <input type="text" name="name" placeholder="First and last name" required />
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="First and last name" required />
             </div>
             <div class="form-group">
-              <label>Organization Name</label>
-              <input type="text" name="organization" placeholder="Childcare center, school, etc." />
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000" />
+            </div>
+            <div class="form-group full">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@yourprogram.com" required />
+            </div>
+            <div class="form-group full">
+              <label for="org">Organization Name</label>
+              <input type="text" id="org" name="organization" placeholder="Your program or school name" />
             </div>
             <div class="form-group">
-              <label>Phone Number</label>
-              <input type="tel" name="phone" placeholder="(555) 000-0000" />
-            </div>
-            <div class="form-group">
-              <label>Email Address</label>
-              <input type="email" name="email" placeholder="you@example.com" required />
-            </div>
-            <div class="form-group">
-              <label>Type of Program</label>
-              <select name="program_type">
-                <option value="">Select your program type...</option>
+              <label for="program-type">Program Type</label>
+              <select id="program-type" name="program_type">
+                <option value="">Select...</option>
                 <option>Childcare Center</option>
                 <option>Preschool</option>
                 <option>School District</option>
-                <option>Church Program</option>
+                <option>Church / Faith-Based Program</option>
                 <option>Home Daycare</option>
                 <option>Other</option>
               </select>
             </div>
             <div class="form-group">
-              <label>What Do You Need Help With?</label>
-              <select name="service">
-                <option value="">Select a service area...</option>
-                <option>Staff Training & Development</option>
+              <label for="service">Service Interest</label>
+              <select id="service" name="service">
+                <option value="">Select...</option>
+                <option>Staff Training &amp; Development</option>
                 <option>Curriculum Development</option>
-                <option>Program Assessment</option>
+                <option>Program Assessment &amp; Quality</option>
                 <option>Licensing / Accreditation Support</option>
-                <option>Leadership Coaching</option>
+                <option>Director &amp; Leadership Coaching</option>
                 <option>Program Launch Support</option>
                 <option>Not Sure — Let's Talk</option>
               </select>
             </div>
-            <div class="form-group">
-              <label>Message</label>
-              <textarea name="message" placeholder="Tell us a bit about your program and what you're looking for..."></textarea>
+            <div class="form-group full">
+              <label for="message">Tell us about your program</label>
+              <textarea id="message" name="message" placeholder="What's the current situation? What are you hoping to improve or build?"></textarea>
             </div>
-            <button type="submit" class="form-submit">Send My Message 🌱</button>
-          </form>
-        </div>
-
+          </div>
+          <button type="submit" class="submit-btn">Send My Message</button>
+        </form>
       </div>
+
     </div>
   </section>
 
   <footer>
-    <div class="container footer-inner">
-      <div>
-        <div class="logo">🌱 J&C Early Childhood Consulting</div>
-        <p>Supporting early childhood programs nationwide.</p>
-        <p style="margin-top: 8px; font-size: 0.8rem; color: #94A3B8;">J&C Early Childhood Consulting LLC</p>
+    <div class="footer-inner container">
+      <div class="footer-col">
+        <div class="footer-brand">J&amp;C Early Childhood Consulting</div>
+        <p>Expert consulting for early childhood programs — where expertise meets real-world results.</p>
+        <p class="footer-sub">J&amp;C Early Childhood Consulting LLC</p>
       </div>
-      <div>
+      <div class="footer-col">
         <h4>Quick Links</h4>
         <ul>
           <li><a href="index.html">Home</a></li>
@@ -149,7 +140,7 @@
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
-      <div>
+      <div class="footer-col">
         <h4>Contact</h4>
         <p>📞 <a href="tel:9092041477">(909) 204-1477</a></p>
         <p>✉️ <a href="mailto:contact@jcearlychildhood.com">contact@jcearlychildhood.com</a></p>
@@ -157,9 +148,8 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2026 J&C Early Childhood Consulting LLC. All rights reserved.</p>
+      <p>© 2026 J&amp;C Early Childhood Consulting LLC. All rights reserved.</p>
     </div>
   </footer>
-
 </body>
 </html>
