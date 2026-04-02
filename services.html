@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services | J&C Early Childhood Consulting LLC</title>
+  <meta name="description" content="Explore our full range of early childhood consulting services including staff training, curriculum development, licensing support, leadership coaching, and more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .service-card {
+      background: white;
+      border-radius: 8px;
+      padding: 2.5rem;
+      box-shadow: var(--shadow);
+      border-left: 6px solid var(--primary-green);
+      transition: all 0.3s ease;
+    }
+
+    .service-card:hover {
+      box-shadow: var(--shadow-md);
+      transform: translateY(-4px);
+    }
+
+    .service-card h3 {
+      color: var(--primary-green);
+      font-size: 1.4rem;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .service-card .service-icon {
+      font-size: 1.75rem;
+    }
+
+    .service-card ul {
+      list-style: none;
+      margin-top: 1rem;
+    }
+
+    .service-card ul li {
+      padding: 0.4rem 0;
+      color: #555;
+      padding-left: 1.5rem;
+      position: relative;
+    }
+
+    .service-card ul li::before {
+      content: '→';
+      color: var(--accent-yellow);
+      position: absolute;
+      left: 0;
+      font-weight: 700;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 2rem;
+    }
+
+    @media (max-width: 768px) {
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .page-hero {
+      background: linear-gradient(135deg, var(--primary-green) 0%, #4A7158 100%);
+      color: white;
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+
+    .page-hero h1 {
+      color: white;
+      font-size: 2.75rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .page-hero p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="navbar">
+      <a href="index.html" class="logo">J&amp;C Early Childhood Consulting</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html" class="active">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <div class="page-hero">
+    <h1>Our Services</h1>
+    <p>Comprehensive consulting support tailored to your program's unique needs and goals.</p>
+  </div>
+
+  <!-- Services Intro -->
+  <section class="section" style="background-color: var(--cream); padding-bottom: 1rem;">
+    <div class="container text-center">
+      <p style="max-width: 800px; margin: 0 auto; font-size: 1.1rem; color: #555; line-height: 1.9;">
+        Every early childhood program is different, and your consulting support should be too. We offer a full range of services — from hands-on staff training to comprehensive program launches — designed to meet you exactly where you are and take you where you want to go.
+      </p>
+    </div>
+  </section>
+
+  <!-- Services Grid -->
+  <section class="section" style="background-color: var(--cream);">
+    <div class="container">
+      <div class="services-grid">
+
+        <!-- 1. Staff Training -->
+        <div class="service-card">
+          <h3>
+            <span class="service-icon">👩‍🏫</span>
+            Staff Training &amp; Development
+          </h3>
+          <p>Your staff is your program's greatest asset. We provide targeted, engaging professional development that translates directly into better outcomes for children and families.</p>
+          <ul>
+            <li>Child development milestones &amp; best practices</li>
+            <li>Positive guidance and behavior management</li>
+            <li>Family engagement strategies</li>
+            <li>Health, safety &amp; emergency procedures</li>
+            <li>Diversity, equity, and inclusion in early care</li>
+            <li>Customized trainings for your specific needs</li>
+          </ul>
+        </div>
+
+        <!-- 2. Curriculum Development -->
+        <div class="service-card">
+          <h3>
+            <span class="service-icon">📚</span>
+            Curriculum Development
+          </h3>
+          <p>We help you build or refine curriculum that is developmentally appropriate, intentional, and aligned with your program philosophy — without the overwhelm.</p>
+          <ul>
+            <li>Age-appropriate lesson planning frameworks</li>
+            <li>Alignment with state early learning standards</li>
+            <li>Play-based and inquiry-based approaches</li>
+            <li>STEM integration for early learners</li>
+            <li>Assessment tools and portfolio systems</li>
+            <li>Transition-to-kindergarten readiness planning</li>
+          </ul>
+        </div>
+
+        <!-- 3. Program Assessment -->
+        <div class="service-card">
+          <h3>
+            <span class="service-icon">📋</span>
+            Program Assessment
+          </h3>
+          <p>Before you can improve, you need a clear picture of where things stand. Our comprehensive program assessments give you that clarity — honestly and constructively.</p>
+          <ul>
+            <li>Classroom environment review (ECERS/ITERS)</li>
+            <li>Curriculum and instructional practice evaluation</li>
+            <li>Staff performance and interactions observation</li>
+            <li>Policy and procedure audit</li>
+            <li>Detailed findings report with action steps</li>
+            <li>Follow-up coaching and support available</li>
+          </ul>
+        </div>
+
+        <!-- 4. Licensing / Accreditation -->
+        <div class="service-card">
+          <h3>
+            <span class="service-icon">📜</span>
+            Licensing &amp; Accreditation Support
+          </h3>
+          <p>The path to licensing and accreditation can feel overwhelming. We've navigated it from every angle — as a teacher, director, and at the corporate level — and we'll walk it with you.</p>
+          <ul>
+            <li>State childcare licensing preparation &amp; compliance</li>
+            <li>NAEYC accreditation readiness &amp; support</li>
+            <li>NAC and state quality rating systems (QRIS)</li>
+            <li>Policy manual development and review</li>
+            <li>Documentation and file organization</li>
+            <li>Mock visits and preparation coaching</li>
+          </ul>
+        </div>
+
+        <!-- 5. Director & Leadership Coaching -->
+        <div class="service-card">
+          <h3>
+            <span class="service-icon">🌱</span>
+            Director &amp; Leadership Coaching
+          </h3>
+          <p>Running an early childhood program is hard. Leading people, managing families, meeting regulations — it's a lot to carry. We provide consistent, confidential coaching for the person at the top.</p>
+          <ul>
+            <li>One-on-one director coaching sessions</li>
+            <li>Staff management and communication strategies</li>
+            <li>Building strong team culture</li>
+            <li>Enrollment, retention, and parent communication</li>
+            <li>Time management and director systems</li>
+            <li>Transitioning from teacher to director</li>
+          </ul>
+        </div>
+
+        <!-- 6. Program Launch Support -->
+        <div class="service-card">
+          <h3>
+            <span class="service-icon">🚀</span>
+            Program Launch Support
+          </h3>
+          <p>Starting a new early childhood program is one of the most exciting and stressful things you can do. We've done it — and we'll walk alongside you every step of the way.</p>
+          <ul>
+            <li>Pre-opening licensing and regulatory roadmap</li>
+            <li>Space setup and classroom design consultation</li>
+            <li>Policy, handbook, and forms development</li>
+            <li>Staff hiring, onboarding, and training</li>
+            <li>Curriculum and supply selection</li>
+            <li>Enrollment systems and marketing basics</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Not Sure Where to Start -->
+  <section class="section" style="background-color: white; text-align: center;">
+    <div class="container">
+      <h2>Not Sure Where to Start?</h2>
+      <p style="max-width: 650px; margin: 1rem auto 2rem; color: #555; font-size: 1.05rem;">
+        That's completely normal — and it's exactly what the first conversation is for. Let's talk through where your program is and figure out together what kind of support makes the most sense.
+      </p>
+      <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+        <a href="contact.html" class="btn btn-primary">Schedule a Free Consultation</a>
+        <a href="tel:9092041477" class="btn btn-secondary">Call (909) 204-1477</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>J&amp;C Early Childhood Consulting LLC</h3>
+        <p style="color: #CCC; font-size: 0.95rem; line-height: 1.8;">
+          Supporting early childhood programs with expert consulting,
+          training, and guidance — nationwide.
+        </p>
+      </div>
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-section">
+        <h3>Contact</h3>
+        <a href="tel:9092041477" class="footer-phone">(909) 204-1477</a>
+        <a href="mailto:contact@jcearlychildhood.com" style="color: #CCC;">contact@jcearlychildhood.com</a>
+        <p style="color: #CCC; margin-top: 0.75rem; font-size: 0.9rem;">Serving programs nationwide</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2024 J&amp;C Early Childhood Consulting LLC. All rights reserved.
+    </div>
+  </footer>
+
+</body>
+</html>
